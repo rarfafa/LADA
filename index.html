@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LADA - Современные Российские Автомобили</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <style>
+        .car-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .hero-bg {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://i.pinimg.com/736x/f8/79/66/f87966a2ded8b0ee8aca629f876c8100.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg">
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center">
+<img src="https://yt3.googleusercontent.com/ytc/AIdro_lotaMryFVAAuV8w7N2nzgGkjLZItl3IEBtOqXy3PXz2g=s900-c-k-c0x00ffffff-no-rj" 
+                     alt="LADA" 
+                     class="h-10 w-13 mr-2">
+                    <i data-feather="car" class="text-red-600 mr-2"></i>
+                    <span class="font-bold text-xl text-gray-800">LADA Drive</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gray-800 hover:text-red-600">Главная</a>
+                    <div class="relative group">
+                        <a href="#" class="text-gray-800 hover:text-red-600 flex items-center">
+                            Модели LADA <i data-feather="chevron-down" class="ml-1 w-4 h-4"></i>
+                        </a>
+                        <div class="absolute hidden group-hover:block bg-white shadow-lg rounded-md mt-1 p-2 w-48">
+                            <a href="vesta.html" class="block px-4 py-2 hover:bg-gray-100 rounded">Lada Vesta</a>
+                            <a href="granta.html" class="block px-4 py-2 hover:bg-gray-100 rounded">Lada Granta</a>
+                            <a href="xray.html" class="block px-4 py-2 hover:bg-gray-100 rounded">Lada XRAY</a>
+                            <a href="niva.html" class="block px-4 py-2 hover:bg-gray-100 rounded">Lada Niva Travel</a>
+                        </div>
+                    </div>
+                    <a href="index.html#promo" class="text-gray-800 hover:text-red-600">Акции</a>
+                    <a href="contacts.html" class="text-gray-800 hover:text-red-600">Контакты</a>
+                </div>
+                <div class="md:hidden">
+                    <i data-feather="menu"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-bg text-white py-20 md:py-32">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">Новый LADA. Современный стиль</h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-2xl mx-auto">Надежность, проверенная временем. Технологии, доступные сегодня.</p>
+            <button onclick="document.getElementById('models').scrollIntoView({behavior: 'smooth'})" 
+        class="bg-red-600 hover:bg-red-700 text-white font-bold py-3 px-8 rounded-full transition duration-300 transform hover:scale-105">
+    Выбрать модель
+</button>
+          
+        </div>
+    </section>
+
+    <!-- Brand Benefits -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">LADA 2020: Технологии, доступные каждому</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center p-6">
+                    <i data-feather="award" class="mx-auto text-red-600 w-12 h-12 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Обновленный дизайн</h3>
+                    <p class="text-gray-600">Современные линии кузова и стильный интерьер</p>
+                </div>
+                <div class="text-center p-6">
+                    <i data-feather="wifi" class="mx-auto text-red-600 w-12 h-12 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Мультимедийные системы</h3>
+                    <p class="text-gray-600">Интеграция со смартфоном и навигация</p>
+                </div>
+                <div class="text-center p-6">
+                    <i data-feather="shield" class="mx-auto text-red-600 w-12 h-12 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Надежность</h3>
+                    <p class="text-gray-600">Проверенные решения и доступный сервис</p>
+                </div>
+                <div class="text-center p-6">
+                    <i data-feather="dollar-sign" class="mx-auto text-red-600 w-12 h-12 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Выгодные условия</h3>
+                    <p class="text-gray-600">Специальные кредитные программы</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Model Showcase -->
+    <section id="models" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Все новые модели LADA 2020</h2>
+            <p class="text-center text-gray-600 max-w-2xl mx-auto mb-12">Откройте для себя полный модельный ряд обновленных автомобилей LADA — идеальное сочетание стиля, комфорта и надежности.</p>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Vesta -->
+                <div class="car-card bg-white rounded-lg overflow-hidden shadow-md transition duration-300">
+                    <div class="h-48 bg-gray-200">
+                        <!-- [БЛОК ДЛЯ ФОТОГРАФИИ: Lada Vesta - вид спереди] -->
+                        <img src="https://avatars.mds.yandex.net/i?id=3ae492fdfa5ac482e6d7c9323f33198f61343c89-5194807-images-thumbs&n=13" alt="Lada Vesta" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">LADA Vesta</h3>
+                        <p class="text-gray-600 mb-4">Флагман модельного ряда с современным дизайном и богатой комплектацией. Идеальный выбор для тех, кто ценит комфорт и стиль.</p>
+                        <ul class="mb-4 space-y-2">
+                            <li class="flex items-center"><i data-feather="check" class="text-red-600 mr-2 w-4 h-4"></i> Седан/Универсал/Кросс</li>
+                            <li class="flex items-center"><i data-feather="check" class="text-red-600 mr-2 w-4 h-4"></i> 1.6L / 1.8L двигатели</li>
+                            <li class="flex items-center"><i data-feather="check" class="text-red-600 mr-2 w-4 h-4"></i> Мультимедиа с 8" экраном</li>
+                        </ul>
+                        <a href="vesta.html" class="w-full bg-red-600 hover:bg-red-700 text-white py-2 px-4 rounded transition duration-300 inline-block text-center">
+    Узнать подробнее
+</a>
+                    </div>
+                </div>
+
+                <!-- Granta -->
+                <div class="car-card bg-white rounded-lg overflow-hidden shadow-md transition duration-300">
+                    <div class="h-48 bg-gray-200">
+                        <!-- [БЛОК ДЛЯ ФОТОГРАФИИ: Lada Granta - вид сбоку] -->
+                        <img src="https://avatars.mds.yandex.net/i?id=3bb28299f68b61eed21d3cd5c71f1916d0eb0d9e-4589829-images-thumbs&n=13" alt="Lada Granta" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">LADA Granta</h3>
+                        <p class="text-gray-600 mb-4">Доступный и экономичный автомобиль для города. Обновленная версия с улучшенным интерьером и новыми опциями.</p>
+                        <ul class="mb-4 space-y-2">
+                            <li class="flex items-center"><i data-feather="check" class="text-red-600 mr-2 w-4 h-4"></i> Седан/Лифтбек</li>
+                            <li class="flex items-center"><i data-feather="check" class="text-red-600 mr-2 w-4 h-4"></i> 1.6L двигатель (90-106 л.с.)</li>
+                            <li class="flex items-center"><i data-feather="check" class="text-red-600 mr-2 w-4 h-4"></i> От 5.5L/100km расход</li>
+                        </ul>
+                        <a href="granta.html" class="w-full bg-red-600 hover:bg-red-700 text-white py-2 px-4 rounded transition duration-300 inline-block text-center">
+    Узнать подробнее
+</a>
+                    </div>
+                </div>
+
+                <!-- XRAY -->
+                <div class="car-card bg-white rounded-lg overflow-hidden shadow-md transition duration-300">
+                    <div class="h-48 bg-gray-200">
+                        <!-- [БЛОК ДЛЯ ФОТОГРАФИИ: Lada XRAY - кроссовер вид спереди] -->
+                        <img src="https://avatars.mds.yandex.net/i?id=b39a45329e4d14086abc380804efe29a_l-5519086-images-thumbs&n=13" alt="Lada XRAY" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">LADA XRAY</h3>
+                        <p class="text-gray-600 mb-4">Стильный кроссовер с европейскими корнями. Динамичный дизайн, повышенная посадка и просторный салон.</p>
+                        <ul class="mb-4 space-y-2">
+                            <li class="flex items-center"><i data-feather="check" class="text-red-600 mr-2 w-4 h-4"></i> Клиренс 195 мм</li>
+                            <li class="flex items-center"><i data-feather="check" class="text-red-600 mr-2 w-4 h-4"></i> 1.8L двигатель (122 л.с.)</li>
+                            <li class="flex items-center"><i data-feather="check" class="text-red-600 mr-2 w-4 h-4"></i> Система ESP</li>
+                        </ul>
+						
+                        <a href="xray.html" class="w-full bg-red-600 hover:bg-red-700 text-white py-2 px-4 rounded transition duration-300 inline-block text-center">
+    Узнать подробнее
+</a>
+                    </div>
+                </div>
+
+                <!-- Niva Travel -->
+                <div class="car-card bg-white rounded-lg overflow-hidden shadow-md transition duration-300">
+                    <div class="h-48 bg-gray-200">
+                        <!-- [БЛОК ДЛЯ ФОТОГРАФИИ: Lada Niva Travel - внедорожник в горах] -->
+                        <img src="https://cdnstatic.rg.ru/uploads/images/218/83/54/fb2bbded656100de8776470b192168c4.jpg" alt="Lada Niva Travel" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">LADA Niva Travel</h3>
+                        <p class="text-gray-600 mb-4">Легендарный внедорожник в новом исполнении. Покоряйте любые дороги с постоянным полным приводом.</p>
+                        <ul class="mb-4 space-y-2">
+                            <li class="flex items-center"><i data-feather="check" class="text-red-600 mr-2 w-4 h-4"></i> Постоянный 4WD</li>
+                            <li class="flex items-center"><i data-feather="check" class="text-red-600 mr-2 w-4 h-4"></i> 1.7L двигатель (83 л.с.)</li>
+                            <li class="flex items-center"><i data-feather="check" class="text-red-600 mr-2 w-4 h-4"></i> Угол въезда 37°</li>
+                        </ul>
+						<div style="height: 23px;"></div>
+                        <a href="niva.html" class="w-full bg-red-600 hover:bg-red-700 text-white py-2 px-4 rounded transition duration-300 inline-block text-center">
+    Узнать подробнее
+</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promo Section -->
+    <section id="promo" class="py-16 bg-red-600 text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-6">Выгодный трейд-ин или первый взнос от 0%</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">Специальное предложение до конца месяца: повышенная стоимость вашего автомобиля при обмене и льготные условия кредитования</p>
+            <div class="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+                <div class="bg-white text-gray-800 p-6 rounded-lg">
+                    <h3 class="font-bold text-lg mb-2">Трейд-ин</h3>
+                    <p>+20% к рыночной стоимости вашего авто</p>
+                </div>
+                <div class="bg-white text-gray-800 p-6 rounded-lg">
+                    <h3 class="font-bold text-lg mb-2">Кредит</h3>
+                    <p>Ставка от 5.9% на 5 лет</p>
+                </div>
+                <div class="bg-white text-gray-800 p-6 rounded-lg">
+                    <h3 class="font-bold text-lg mb-2">Рассрочка</h3>
+                    <p>0% первый взнос на 24 месяца</p>
+                </div>
+            </div>
+            <button onclick="openModal()" 
+        class="mt-10 bg-white text-red-600 hover:bg-gray-100 font-bold py-3 px-8 rounded-full transition duration-300 transform hover:scale-105">
+    Оставить заявку
+</button>
+    </section>
+          <!-- Modal -->
+<div id="applicationModal" class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center hidden z-50">
+    <div class="bg-white rounded-lg max-w-md w-full mx-4">
+        <div class="p-6">
+            <div class="flex justify-between items-center mb-4">
+                <h3 class="text-xl font-bold text-gray-800">Оставить заявку</h3>
+                <button onclick="closeModal()" class="text-gray-400 hover:text-gray-600">
+                    <i data-feather="x" class="w-6 h-6"></i>
+                </button>
+            </div>
+            <form id="applicationForm">
+                <div class="space-y-4">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Имя *</label>
+                        <input type="text" required 
+                               class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-red-500">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Телефон *</label>
+                        <input type="tel" required 
+                               class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-red-500">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                        <input type="email" 
+                               class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-red-500">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Интересующая модель</label>
+                        <select class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-red-500">
+                            <option value="">Выберите модель</option>
+                            <option value="vesta">LADA Vesta</option>
+                            <option value="granta">LADA Granta</option>
+                            <option value="xray">LADA XRAY</option>
+                            <option value="niva">LADA Niva Travel</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="mt-6">
+                    <button type="submit" 
+                            class="w-full bg-red-600 hover:bg-red-700 text-white font-bold py-3 px-4 rounded transition duration-300">
+                        Отправить заявку
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">LADA Drive</h3>
+                    <p>Официальный дилер LADA в вашем регионе. Новые автомобили 2020 года с гарантией.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Контакты</h4>
+                    <p><i data-feather="map-pin" class="inline mr-2 w-4 h-4"></i> 120000,
+Республика Казахстан, Алматинская область,
+с.Бесагаш ул.Райымбек батыра 165</p>
+                    <p class="mt-2"><i data-feather="phone" class="inline mr-2 w-4 h-4"></i> 8 700 836 90 80</p>
+                    <p class="mt-2"><i data-feather="clock" class="inline mr-2 w-4 h-4"></i> Пн-Пт: 9:00-21:00</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Модели</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-red-400">Lada Vesta</a></li>
+                        <li><a href="#" class="hover:text-red-400">Lada Granta</a></li>
+                        <li><a href="#" class="hover:text-red-400">Lada XRAY</a></li>
+                        <li><a href="#" class="hover:text-red-400">Lada Niva Travel</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Мы в соцсетях</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="hover:text-red-400"><i data-feather="facebook"></i></a>
+                        <a href="https://www.instagram.com/lada.official.kz/?hl=ru&roistat_visit=1346235" class="hover:text-red-400"><i data-feather="instagram"></i></a>
+                        <a href="#" class="hover:text-red-400"><i data-feather="youtube"></i></a>
+                        <a href="#" class="hover:text-red-400"><i data-feather="twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>© 2023 LADA Drive. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Vanta.js effect
+        VANTA.NET({
+            el: "body",
+            mouseControls: true,
+            touchControls: true,
+            gyroControls: false,
+            minHeight: 200.00,
+            minWidth: 200.00,
+            scale: 1.00,
+            scaleMobile: 1.00,
+            color: 0xef4444,
+            backgroundColor: 0xf9fafb,
+            points: 10.00,
+            maxDistance: 20.00,
+            spacing: 15.00
+        });
+    </script>
+<script>
+// Функции для модального окна
+function openModal() {
+    document.getElementById('applicationModal').classList.remove('hidden');
+    document.body.style.overflow = 'hidden'; // Блокируем скролл страницы
+}
+
+function closeModal() {
+    document.getElementById('applicationModal').classList.add('hidden');
+    document.body.style.overflow = 'auto'; // Возвращаем скролл
+}
+
+// Закрытие по клику вне модального окна
+document.getElementById('applicationModal').addEventListener('click', function(e) {
+    if (e.target === this) {
+        closeModal();
+    }
+});
+
+// Обработка формы
+document.getElementById('applicationForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    // Здесь можно добавить отправку данных на сервер
+    alert('Заявка отправлена! Мы свяжемся с вами в ближайшее время.');
+    closeModal();
+});
+
+// Закрытие по ESC
+document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') {
+        closeModal();
+    }
+});
+</script>
+    <script>
+    feather.replace();
+</script>
+</body>
+</html>
